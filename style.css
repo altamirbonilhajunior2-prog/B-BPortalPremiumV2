@@ -1,0 +1,10 @@
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Arial;background:#070707;color:#fff}
+.top{position:absolute;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:24px 5%}
+.logo{display:flex;gap:12px;align-items:center}.logo img{width:70px}.logo h2{color:#d6aa52}
+nav a{margin-left:18px}
+.hero{height:100vh;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.75)),url(https://images.unsplash.com/photo-1600585154340-be6161a56a0d?auto=format&fit=crop&w=1600&q=80) center/cover}
+.shade{height:100%;display:flex;align-items:center;padding:0 7%}.box{max-width:760px}.gold{color:#d6aa52;letter-spacing:3px}.box h1{font:64px Georgia,serif;margin:18px 0}.box p{font-size:20px;line-height:1.6}
+.cta{margin:28px 0}.cta button{padding:16px 24px;margin-right:12px;border:0;border-radius:6px;background:#d6aa52}.cta .alt{background:transparent;color:#fff;border:1px solid #fff}
+.search{display:flex;gap:10px;background:#fff;padding:16px;border-radius:10px}.search input,.search select{flex:1;padding:12px}.search button{padding:12px 18px}
+.sec{padding:70px 5%}.sec h2{text-align:center;font:42px Georgia,serif;margin-bottom:30px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:#151515;border-radius:14px;overflow:hidden}.ph{height:220px;background:linear-gradient(135deg,#555,#999)}.card h3,.card p{padding:16px}.dark{text-align:center;background:#111}footer{text-align:center;padding:40px;border-top:1px solid #333}footer img{width:80px}
+@media(max-width:900px){.top{flex-direction:column}.cards{grid-template-columns:1fr}.box h1{font-size:42px}.search{flex-direction:column}}
